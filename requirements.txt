@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+faster-whisper==1.2.1
+av==18.1.0
+pydub
+audioop-lts; python_version >= "3.13"
